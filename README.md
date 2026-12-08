@@ -28,7 +28,6 @@ This repository contains the data and R code used in the manuscript. Running the
 | `08c_CTI.R` | Thermal preference of each species (Ti) and Community Temperature Index (CTI) (Supplementary Figures 1-2) |
 | `08d_raincloud.R` | CTI and CHI in the two regions (Figure 4) |
 
-The inputs and outputs of each script are listed at the top of the script. Run the scripts in this order from the project folder (open `macroalgal_regime_shifts.Rproj`).
 
 ## Data
 
